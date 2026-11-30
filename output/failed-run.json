@@ -1,0 +1,45 @@
+{
+  "updatedAt": "2026-11-30T16:03:14.481Z",
+  "sourceCount": 6,
+  "successfulSourceCount": 0,
+  "minimumSuccessfulSources": 4,
+  "sourceResults": [
+    {
+      "url": "https://node.freeclashnode.com/uploads/2026/12/0-20261201.txt",
+      "outputFile": "source-1.txt",
+      "status": "failed",
+      "error": "Response contains no supported node URIs"
+    },
+    {
+      "url": "https://node.freeclashnode.com/uploads/2026/12/1-20261201.txt",
+      "outputFile": "source-2.txt",
+      "status": "failed",
+      "error": "Response contains no supported node URIs"
+    },
+    {
+      "url": "https://node.freeclashnode.com/uploads/2026/12/2-20261201.txt",
+      "outputFile": "source-3.txt",
+      "status": "failed",
+      "error": "Response contains no supported node URIs"
+    },
+    {
+      "url": "https://node.freeclashnode.com/uploads/2026/12/3-20261201.txt",
+      "outputFile": "source-4.txt",
+      "status": "failed",
+      "error": "Response contains no supported node URIs"
+    },
+    {
+      "url": "https://node.freeclashnode.com/uploads/2026/12/4-20261201.txt",
+      "outputFile": "source-5.txt",
+      "status": "failed",
+      "error": "Response contains no supported node URIs"
+    },
+    {
+      "url": "https://www.airportnode.com/stair/20261201-v2ray.txt",
+      "outputFile": "source-6.txt",
+      "status": "failed",
+      "error": "fetch failed"
+    }
+  ],
+  "message": "Too few sources succeeded. Per-source files were updated independently; aggregate files were kept unchanged."
+}
