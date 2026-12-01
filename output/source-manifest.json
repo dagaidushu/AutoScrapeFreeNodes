@@ -1,35 +1,40 @@
 {
-  "updatedAt": "2026-11-30T16:03:14.480Z",
+  "updatedAt": "2026-12-01T07:13:14.330Z",
   "sources": [
     {
       "url": "https://node.freeclashnode.com/uploads/2026/12/0-20261201.txt",
       "outputFile": "source-1.txt",
-      "status": "failed",
-      "error": "Response contains no supported node URIs"
+      "status": "ok",
+      "extractedNodes": 227,
+      "uniqueNodes": 189
     },
     {
       "url": "https://node.freeclashnode.com/uploads/2026/12/1-20261201.txt",
       "outputFile": "source-2.txt",
-      "status": "failed",
-      "error": "Response contains no supported node URIs"
+      "status": "ok",
+      "extractedNodes": 221,
+      "uniqueNodes": 221
     },
     {
       "url": "https://node.freeclashnode.com/uploads/2026/12/2-20261201.txt",
       "outputFile": "source-3.txt",
-      "status": "failed",
-      "error": "Response contains no supported node URIs"
+      "status": "ok",
+      "extractedNodes": 389,
+      "uniqueNodes": 389
     },
     {
       "url": "https://node.freeclashnode.com/uploads/2026/12/3-20261201.txt",
       "outputFile": "source-4.txt",
-      "status": "failed",
-      "error": "Response contains no supported node URIs"
+      "status": "ok",
+      "extractedNodes": 22,
+      "uniqueNodes": 22
     },
     {
       "url": "https://node.freeclashnode.com/uploads/2026/12/4-20261201.txt",
       "outputFile": "source-5.txt",
-      "status": "failed",
-      "error": "Response contains no supported node URIs"
+      "status": "ok",
+      "extractedNodes": 1,
+      "uniqueNodes": 1
     },
     {
       "url": "https://www.airportnode.com/stair/20261201-v2ray.txt",
