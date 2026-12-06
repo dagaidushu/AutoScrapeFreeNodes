@@ -1,33 +1,5 @@
 [
   {
-    "updatedAt": "2026-11-19T13:48:23.349Z",
-    "sourceCount": 6,
-    "nodeCount": 588,
-    "unreachableNodesRemoved": 0,
-    "failedSourceCount": 1,
-    "protocolCounts": {
-      "vless": 304,
-      "vmess": 39,
-      "trojan": 58,
-      "ss": 151,
-      "ssr": 1,
-      "hysteria": 6,
-      "hysteria2": 21,
-      "hy2": 0,
-      "tuic": 0,
-      "socks": 6,
-      "socks4": 0,
-      "socks5": 0,
-      "http": 0,
-      "https": 0,
-      "wireguard": 2,
-      "wg": 0,
-      "anytls": 0,
-      "naive": 0,
-      "shadowtls": 0
-    }
-  },
-  {
     "updatedAt": "2026-11-19T23:11:03.620Z",
     "sourceCount": 6,
     "nodeCount": 643,
@@ -813,6 +785,34 @@
   },
   {
     "updatedAt": "2026-12-05T22:47:21.817Z",
+    "sourceCount": 6,
+    "nodeCount": 492,
+    "unreachableNodesRemoved": 0,
+    "failedSourceCount": 1,
+    "protocolCounts": {
+      "vless": 348,
+      "vmess": 26,
+      "trojan": 17,
+      "ss": 61,
+      "ssr": 0,
+      "hysteria": 4,
+      "hysteria2": 12,
+      "hy2": 0,
+      "tuic": 0,
+      "socks": 1,
+      "socks4": 0,
+      "socks5": 0,
+      "http": 0,
+      "https": 0,
+      "wireguard": 5,
+      "wg": 0,
+      "anytls": 18,
+      "naive": 0,
+      "shadowtls": 0
+    }
+  },
+  {
+    "updatedAt": "2026-12-06T13:52:41.343Z",
     "sourceCount": 6,
     "nodeCount": 492,
     "unreachableNodesRemoved": 0,
