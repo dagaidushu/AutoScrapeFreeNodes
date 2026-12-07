@@ -1,43 +1,38 @@
 {
-  "updatedAt": "2026-12-06T22:54:12.225Z",
+  "updatedAt": "2026-12-07T16:05:25.136Z",
   "sources": [
     {
-      "url": "https://node.freeclashnode.com/uploads/2026/12/0-20261207.txt",
+      "url": "https://node.freeclashnode.com/uploads/2026/12/0-20261208.txt",
       "outputFile": "source-1.txt",
-      "status": "ok",
-      "extractedNodes": 257,
-      "uniqueNodes": 212
+      "status": "failed",
+      "error": "Response contains no supported node URIs"
     },
     {
-      "url": "https://node.freeclashnode.com/uploads/2026/12/1-20261207.txt",
+      "url": "https://node.freeclashnode.com/uploads/2026/12/1-20261208.txt",
       "outputFile": "source-2.txt",
-      "status": "ok",
-      "extractedNodes": 191,
-      "uniqueNodes": 191
+      "status": "failed",
+      "error": "Response contains no supported node URIs"
     },
     {
-      "url": "https://node.freeclashnode.com/uploads/2026/12/2-20261207.txt",
+      "url": "https://node.freeclashnode.com/uploads/2026/12/2-20261208.txt",
       "outputFile": "source-3.txt",
-      "status": "ok",
-      "extractedNodes": 66,
-      "uniqueNodes": 66
+      "status": "failed",
+      "error": "Response contains no supported node URIs"
     },
     {
-      "url": "https://node.freeclashnode.com/uploads/2026/12/3-20261207.txt",
+      "url": "https://node.freeclashnode.com/uploads/2026/12/3-20261208.txt",
       "outputFile": "source-4.txt",
-      "status": "ok",
-      "extractedNodes": 20,
-      "uniqueNodes": 20
+      "status": "failed",
+      "error": "Response contains no supported node URIs"
     },
     {
-      "url": "https://node.freeclashnode.com/uploads/2026/12/4-20261207.txt",
+      "url": "https://node.freeclashnode.com/uploads/2026/12/4-20261208.txt",
       "outputFile": "source-5.txt",
-      "status": "ok",
-      "extractedNodes": 1,
-      "uniqueNodes": 1
+      "status": "failed",
+      "error": "Response contains no supported node URIs"
     },
     {
-      "url": "https://www.airportnode.com/stair/20261207-v2ray.txt",
+      "url": "https://www.airportnode.com/stair/20261208-v2ray.txt",
       "outputFile": "source-6.txt",
       "status": "failed",
       "error": "fetch failed"
