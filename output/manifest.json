@@ -1,55 +1,55 @@
 {
-  "updatedAt": "2026-12-20T10:21:29.172Z",
+  "updatedAt": "2026-12-20T20:15:50.917Z",
   "sourceCount": 6,
   "sourceResults": [
     {
-      "url": "https://node.freeclashnode.com/uploads/2026/12/0-20261220.txt",
+      "url": "https://node.freeclashnode.com/uploads/2026/12/0-20261221.txt",
       "outputFile": "source-1.txt",
       "status": "ok",
-      "extractedNodes": 301,
-      "uniqueNodes": 249
+      "extractedNodes": 305,
+      "uniqueNodes": 252
     },
     {
-      "url": "https://node.freeclashnode.com/uploads/2026/12/1-20261220.txt",
+      "url": "https://node.freeclashnode.com/uploads/2026/12/1-20261221.txt",
       "outputFile": "source-2.txt",
       "status": "ok",
-      "extractedNodes": 255,
-      "uniqueNodes": 255
+      "extractedNodes": 230,
+      "uniqueNodes": 230
     },
     {
-      "url": "https://node.freeclashnode.com/uploads/2026/12/2-20261220.txt",
+      "url": "https://node.freeclashnode.com/uploads/2026/12/2-20261221.txt",
       "outputFile": "source-3.txt",
       "status": "ok",
-      "extractedNodes": 3689,
-      "uniqueNodes": 3689
+      "extractedNodes": 2697,
+      "uniqueNodes": 2697
     },
     {
-      "url": "https://node.freeclashnode.com/uploads/2026/12/3-20261220.txt",
+      "url": "https://node.freeclashnode.com/uploads/2026/12/3-20261221.txt",
       "outputFile": "source-4.txt",
       "status": "ok",
       "extractedNodes": 24,
       "uniqueNodes": 24
     },
     {
-      "url": "https://node.freeclashnode.com/uploads/2026/12/4-20261220.txt",
+      "url": "https://node.freeclashnode.com/uploads/2026/12/4-20261221.txt",
       "outputFile": "source-5.txt",
       "status": "ok",
       "extractedNodes": 1,
       "uniqueNodes": 1
     },
     {
-      "url": "https://www.airportnode.com/stair/20261220-v2ray.txt",
+      "url": "https://www.airportnode.com/stair/20261221-v2ray.txt",
       "outputFile": "source-6.txt",
       "status": "failed",
       "error": "fetch failed"
     }
   ],
   "counts": {
-    "extracted": 4270,
-    "exactUnique": 4218,
-    "semanticUnique": 4188,
-    "semanticDuplicatesRemoved": 30,
-    "reachableNodes": 4188,
+    "extracted": 3257,
+    "exactUnique": 3204,
+    "semanticUnique": 3175,
+    "semanticDuplicatesRemoved": 29,
+    "reachableNodes": 3175,
     "unreachableNodesRemoved": 0
   },
   "connectivityCheck": {
@@ -60,29 +60,29 @@
     "concurrency": 32
   },
   "protocolCounts": {
-    "vless": 1584,
-    "vmess": 977,
-    "trojan": 79,
-    "ss": 1167,
+    "vless": 1136,
+    "vmess": 698,
+    "trojan": 53,
+    "ss": 1153,
     "ssr": 1,
-    "hysteria": 23,
-    "hysteria2": 273,
+    "hysteria": 7,
+    "hysteria2": 101,
     "hy2": 0,
     "tuic": 3,
-    "socks": 57,
+    "socks": 11,
     "socks4": 0,
     "socks5": 0,
     "http": 0,
     "https": 0,
     "wireguard": 1,
     "wg": 0,
-    "anytls": 23,
+    "anytls": 11,
     "naive": 0,
     "shadowtls": 0
   },
   "failedSources": [
     {
-      "url": "https://www.airportnode.com/stair/20261220-v2ray.txt",
+      "url": "https://www.airportnode.com/stair/20261221-v2ray.txt",
       "error": "fetch failed"
     }
   ]
