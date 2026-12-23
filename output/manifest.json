@@ -1,12 +1,13 @@
 {
-  "updatedAt": "2026-12-22T21:38:53.205Z",
+  "updatedAt": "2026-12-23T11:46:05.640Z",
   "sourceCount": 6,
   "sourceResults": [
     {
       "url": "https://node.freeclashnode.com/uploads/2026/12/0-20261223.txt",
       "outputFile": "source-1.txt",
-      "status": "failed",
-      "error": "Response contains no supported node URIs"
+      "status": "ok",
+      "extractedNodes": 318,
+      "uniqueNodes": 265
     },
     {
       "url": "https://node.freeclashnode.com/uploads/2026/12/1-20261223.txt",
@@ -44,11 +45,11 @@
     }
   ],
   "counts": {
-    "extracted": 3220,
-    "exactUnique": 3184,
-    "semanticUnique": 3170,
-    "semanticDuplicatesRemoved": 14,
-    "reachableNodes": 3170,
+    "extracted": 3538,
+    "exactUnique": 3449,
+    "semanticUnique": 3415,
+    "semanticDuplicatesRemoved": 34,
+    "reachableNodes": 3415,
     "unreachableNodesRemoved": 0
   },
   "connectivityCheck": {
@@ -59,31 +60,27 @@
     "concurrency": 32
   },
   "protocolCounts": {
-    "vless": 972,
-    "vmess": 806,
-    "trojan": 39,
-    "ss": 1201,
+    "vless": 1152,
+    "vmess": 822,
+    "trojan": 62,
+    "ss": 1220,
     "ssr": 0,
     "hysteria": 2,
     "hysteria2": 113,
     "hy2": 0,
     "tuic": 3,
-    "socks": 13,
+    "socks": 14,
     "socks4": 0,
     "socks5": 0,
     "http": 0,
     "https": 0,
     "wireguard": 1,
     "wg": 0,
-    "anytls": 20,
+    "anytls": 26,
     "naive": 0,
     "shadowtls": 0
   },
   "failedSources": [
-    {
-      "url": "https://node.freeclashnode.com/uploads/2026/12/0-20261223.txt",
-      "error": "Response contains no supported node URIs"
-    },
     {
       "url": "https://www.airportnode.com/stair/20261223-v2ray.txt",
       "error": "fetch failed"

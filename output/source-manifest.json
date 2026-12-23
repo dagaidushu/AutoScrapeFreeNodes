@@ -1,11 +1,12 @@
 {
-  "updatedAt": "2026-12-22T21:38:53.163Z",
+  "updatedAt": "2026-12-23T11:46:05.607Z",
   "sources": [
     {
       "url": "https://node.freeclashnode.com/uploads/2026/12/0-20261223.txt",
       "outputFile": "source-1.txt",
-      "status": "failed",
-      "error": "Response contains no supported node URIs"
+      "status": "ok",
+      "extractedNodes": 318,
+      "uniqueNodes": 265
     },
     {
       "url": "https://node.freeclashnode.com/uploads/2026/12/1-20261223.txt",
