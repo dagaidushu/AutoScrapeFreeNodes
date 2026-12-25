@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-25T11:44:57.603Z",
+  "updatedAt": "2026-12-25T21:30:54.630Z",
   "sources": [
     {
-      "url": "https://node.freeclashnode.com/uploads/2026/12/0-20261225.txt",
+      "url": "https://node.freeclashnode.com/uploads/2026/12/0-20261226.txt",
       "outputFile": "source-1.txt",
       "status": "ok",
-      "extractedNodes": 334,
-      "uniqueNodes": 280
+      "extractedNodes": 342,
+      "uniqueNodes": 287
     },
     {
-      "url": "https://node.freeclashnode.com/uploads/2026/12/1-20261225.txt",
+      "url": "https://node.freeclashnode.com/uploads/2026/12/1-20261226.txt",
       "outputFile": "source-2.txt",
       "status": "ok",
-      "extractedNodes": 161,
-      "uniqueNodes": 161
+      "extractedNodes": 183,
+      "uniqueNodes": 183
     },
     {
-      "url": "https://node.freeclashnode.com/uploads/2026/12/2-20261225.txt",
+      "url": "https://node.freeclashnode.com/uploads/2026/12/2-20261226.txt",
       "outputFile": "source-3.txt",
       "status": "ok",
-      "extractedNodes": 2906,
-      "uniqueNodes": 2906
+      "extractedNodes": 2790,
+      "uniqueNodes": 2790
     },
     {
-      "url": "https://node.freeclashnode.com/uploads/2026/12/3-20261225.txt",
+      "url": "https://node.freeclashnode.com/uploads/2026/12/3-20261226.txt",
       "outputFile": "source-4.txt",
       "status": "ok",
       "extractedNodes": 22,
       "uniqueNodes": 22
     },
     {
-      "url": "https://node.freeclashnode.com/uploads/2026/12/4-20261225.txt",
+      "url": "https://node.freeclashnode.com/uploads/2026/12/4-20261226.txt",
       "outputFile": "source-5.txt",
       "status": "ok",
       "extractedNodes": 1,
       "uniqueNodes": 1
     },
     {
-      "url": "https://www.airportnode.com/stair/20261225-v2ray.txt",
+      "url": "https://www.airportnode.com/stair/20261226-v2ray.txt",
       "outputFile": "source-6.txt",
       "status": "failed",
       "error": "fetch failed"
